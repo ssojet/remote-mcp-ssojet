@@ -11,7 +11,7 @@
     "devDependencies": {
         "@cloudflare/workers-oauth-provider": "^0.0.5",
         "@cloudflare/workers-types": "^4.20250509.0",
-        "@modelcontextprotocol/sdk": "^1.11.1",
+        "@modelcontextprotocol/sdk": "^1.32.2",
         "hono": "^4.7.9",
         "jose": "^6.0.11",
         "just-pick": "^4.2.0",
@@ -19,7 +19,7 @@
         "prettier": "^3.5.3",
         "typescript": "^5.8.3",
         "workers-mcp": "0.1.0-3",
-        "wrangler": "^4.14.4",
+        "wrangler": "^4.59.1",
         "zod": "^3.24.4"
     }
 }
